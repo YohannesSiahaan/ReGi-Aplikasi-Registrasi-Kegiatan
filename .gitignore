@@ -1,0 +1,7 @@
+uploads/identitas/*
+!uploads/identitas/.gitkeep
+!uploads/identitas/contoh_ktm_1.png
+!uploads/identitas/contoh_ktm_2.png
+!uploads/identitas/contoh_ktm_3.png
+.DS_Store
+Thumbs.db
